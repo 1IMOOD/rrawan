@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>rRawan | روان</title>
+<meta name="description" content="الموقع الرسمي لـ rRawan — البث المباشر، الكليبات، الدعم وكل الحسابات.">
+<meta property="og:title" content="rRawan | روان">
+<meta property="og:image" content="https://files.kick.com/images/channel/5747494/banner_image/b1887acd-ea1e-4583-b84f-0e0e3beb465a.webp">
+<link rel="icon" href="https://files.kick.com/images/user/5839876/profile_image/conversion/fc7addf6-07a4-4168-b825-cee385d30b05-fullsize.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: سهرة بث — ليلي، مرح، واثق
+   IDEA: صفحة القناة نفسها: شاشة بث وشات جنبها
+   PICTURE: مشغل كيك الحي + الشات
+   COLOUR: أسود ليلي، أخضر كيك، وردي روان
+   LAYOUT: هيدر ثابت، بث، كليبات، دعم، حسابات، فوتر */
+:root{--bg:#0b0b10;--card:#15151d;--card2:#1d1d28;--line:#2a2a38;--ink:#f4f4f8;--mute:#a3a3b6;--kick:#53fc18;--rose:#ff5fa2;--r:18px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Tajawal",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:1240px;margin-inline:auto;padding-inline:max(4vw,16px)}
+h2{font-size:clamp(26px,3.4vw,38px);line-height:1.1;margin:0 0 6px;font-weight:900}
+.sub{color:var(--mute);margin:0 0 24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;font-weight:700;border:1px solid var(--line);background:var(--card2);transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+.btn.k{background:var(--kick);color:#061200;border-color:var(--kick)}
+.btn.p{background:var(--rose);color:#1a0010;border-color:var(--rose)}
+.btn svg{width:20px;height:20px;flex:none}
+section{padding-block:clamp(40px,6vw,80px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:20;background:rgba(11,11,16,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:16px;min-height:66px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:20px}
+.brand img{width:38px;height:38px;border-radius:50%;border:2px solid var(--kick)}
+.links{display:flex;gap:4px;margin-inline-start:auto;overflow-x:auto}
+.links a{padding:10px 14px;border-radius:999px;color:var(--mute);font-weight:500;white-space:nowrap}
+.links a:hover{color:var(--ink);background:var(--card2)}
+@media(max-width:640px){.nav{padding-block:8px}.links{width:100%;margin:0}}
+</style>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><img src="https://files.kick.com/images/user/5839876/profile_image/conversion/fc7addf6-07a4-4168-b825-cee385d30b05-fullsize.webp" alt="">rRawan</a>
+    <nav class="links" aria-label="أقسام الموقع">
+      <a href="#live">البث</a><a href="#clips">الكليبات</a><a href="#support">الدعم</a><a href="#socials">الحسابات</a><a href="#discord">الديسكورد</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+.hero{position:relative;padding:0;isolation:isolate}
+.banner{height:clamp(150px,24vw,300px);background:#111 center/cover no-repeat;position:relative}
+.banner::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,var(--bg) 2%,rgba(11,11,16,.35) 60%,rgba(11,11,16,.1))}
+.who{display:flex;align-items:flex-end;gap:22px;margin-top:-70px;position:relative;flex-wrap:wrap}
+.ava{width:clamp(110px,14vw,150px);aspect-ratio:1;border-radius:50%;border:5px solid var(--bg);outline:3px solid var(--kick);object-fit:cover;background:var(--card)}
+.who h1{font-size:clamp(38px,6vw,64px);line-height:1;margin:0;font-weight:900;letter-spacing:-.5px}
+.who p{margin:6px 0 0;color:var(--mute)}
+.meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:6px 14px;border-radius:999px;background:var(--card2);border:1px solid var(--line);font-size:14px;color:var(--mute)}
+.pill b{color:var(--ink)}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--kick);box-shadow:0 0 0 0 var(--kick);animation:pulse 1.8s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(83,252,24,0)}100%{box-shadow:0 0 0 0 rgba(83,252,24,0)}}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-inline-start:auto;padding-bottom:8px}
+</style>
+<section class="hero" id="top">
+  <div class="banner" style="background-image:url('https://files.kick.com/images/channel/5747494/banner_image/b1887acd-ea1e-4583-b84f-0e0e3beb465a.webp')"></div>
+  <div class="wrap who">
+    <img class="ava" src="https://files.kick.com/images/user/5839876/profile_image/conversion/fc7addf6-07a4-4168-b825-cee385d30b05-fullsize.webp" alt="صورة روان">
+    <div>
+      <h1>rRawan</h1>
+      <p>روان — ستريمر على كيك · GTA V وسوالف</p>
+      <div class="meta">
+        <span class="pill"><span class="dot"></span> البث على <b>kick.com/rrawan</b></span>
+        <span class="pill"><b>+3.9K</b> متابع على كيك</span>
+      </div>
+    </div>
+    <div class="cta">
+      <a class="btn k" href="https://kick.com/rrawan" target="_blank" rel="noopener">تابعها على كيك</a>
+      <a class="btn p" href="https://creators.sa/rawanrr" target="_blank" rel="noopener">ادعمها 💜</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.stage{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:16px;align-items:stretch}
+.player,.chat{background:#000;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.player{aspect-ratio:16/9}
+.player iframe,.chat iframe{width:100%;height:100%;border:0;display:block}
+.chat{display:flex;flex-direction:column;min-height:420px}
+.chat .bar{display:flex;align-items:center;justify-content:space-between;padding:10px 14px;background:var(--card);border-bottom:1px solid var(--line);font-weight:700;font-size:15px}
+.chat .bar a{color:var(--kick);font-weight:500;font-size:14px}
+.chat iframe{flex:1;min-height:0}
+.under{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;align-items:center}
+.under .note{color:var(--mute);font-size:14px;margin-inline-start:auto}
+.tabs{display:none;gap:8px;margin-bottom:12px}
+.tabs button{flex:1;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--mute);font:700 15px "Tajawal",sans-serif;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--kick);color:#061200;border-color:var(--kick)}
+@media(max-width:960px){.stage{grid-template-columns:1fr}.chat{height:480px}}
+</style>
+<section id="live">
+  <div class="wrap">
+    <h2>البث المباشر</h2>
+    <p class="sub">إذا روان أونلاين تشوف البث هنا مباشرة، وتقدر تكتب في الشات بعد ما تسجل دخولك في كيك.</p>
+    <div class="stage" id="stage">
+      <div class="player">
+        <iframe src="https://player.kick.com/rrawan?autoplay=true&muted=true" title="بث روان المباشر على كيك" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+      </div>
+      <div class="chat" id="chatBox">
+        <div class="bar"><span>شات البث</span><a href="https://kick.com/popout/rrawan/chat" target="_blank" rel="noopener">افتح الشات بنافذة ↗</a></div>
+        <iframe src="https://kick.com/popout/rrawan/chat" title="شات بث روان"></iframe>
+      </div>
+    </div>
+    <div class="under">
+      <a class="btn k" href="https://kick.com/rrawan" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M2 2h6v4h2V4h2V2h10v6h-2v2h-2v4h2v2h2v6H12v-2h-2v-2H8v4H2z"/></svg>
+        روح للبث في كيك</a>
+      <a class="btn" href="https://kick.com/rrawan/videos" target="_blank" rel="noopener">البثوث السابقة</a>
+      <span class="note">الصوت يشتغل مكتوم أول — اضغط على المشغل عشان تشغله.</span>
+    </div>
+  </div>
+</section>
+
+<style>
+#clips{background:linear-gradient(180deg,var(--bg),#101018 30%,var(--bg))}
+.head{display:flex;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.head .sub{margin:0}
+.sort{display:flex;gap:6px;margin-inline-start:auto;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px}
+.sort button{min-height:40px;padding:0 16px;border-radius:999px;border:0;background:none;color:var(--mute);font:700 14px "Tajawal",sans-serif;cursor:pointer}
+.sort button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.clip{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;transition:transform .15s,border-color .15s}
+.clip:hover{transform:translateY(-4px);border-color:var(--kick)}
+.th{position:relative;aspect-ratio:16/9;background:#000}
+.th img{width:100%;height:100%;object-fit:cover}
+.th .d,.th .v{position:absolute;bottom:8px;padding:2px 8px;border-radius:6px;background:rgba(0,0,0,.75);font-size:13px;font-weight:700}
+.th .d{left:8px}.th .v{right:8px}
+.th .play{position:absolute;inset:0;margin:auto;width:54px;height:54px;border-radius:50%;background:var(--kick);display:grid;place-items:center;opacity:0;transition:opacity .15s}
+.clip:hover .play{opacity:1}
+.th .play svg{width:22px;height:22px;fill:#061200;margin-left:3px}
+.info{padding:12px 14px}
+.info h3{margin:0;font-size:17px;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.info p{margin:4px 0 0;color:var(--mute);font-size:13px}
+.more{text-align:center;margin-top:26px}
+</style>
+<section id="clips">
+  <div class="wrap">
+    <div class="head">
+      <div><h2>الكليبات</h2><p class="sub">أقوى اللقطات من بثوث روان — اضغط على أي كليب عشان تشوفه.</p></div>
+      <div class="sort" role="group" aria-label="ترتيب الكليبات">
+        <button aria-pressed="true" data-s="views">الأكثر مشاهدة</button>
+        <button aria-pressed="false" data-s="date">الأحدث</button>
+      </div>
+    </div>
+    <div class="grid" id="grid"></div>
+    <div class="more"><a class="btn k" href="https://kick.com/rrawan/clips" target="_blank" rel="noopener">شوف كل الكليبات في كيك</a></div>
+  </div>
+</section>
+
+<style>
+.sup{display:grid;grid-template-columns:1.2fr 1fr;gap:20px;align-items:stretch}
+.box{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(22px,3vw,36px);position:relative;overflow:hidden}
+.box.love{background:radial-gradient(120% 120% at 100% 0%,rgba(255,95,162,.35),transparent 55%),var(--card)}
+.box.love .big{font-size:clamp(28px,4vw,44px);font-weight:900;line-height:1.1;margin:0 0 10px}
+.box.love p{color:var(--mute);margin:0 0 22px;max-width:46ch}
+.ways{display:grid;gap:12px}
+.way{display:flex;gap:14px;align-items:center;padding:14px;border-radius:14px;background:var(--card2);border:1px solid var(--line)}
+.way .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;flex:none;font-size:20px;background:var(--bg)}
+.way b{display:block}.way span{color:var(--mute);font-size:14px}
+@media(max-width:820px){.sup{grid-template-columns:1fr}}
+</style>
+<section id="support">
+  <div class="wrap">
+    <h2>الدعم</h2>
+    <p class="sub">كل دعم يساعد روان تستمر وتطور البث.</p>
+    <div class="sup">
+      <div class="box love">
+        <p class="big">ادعموا المسكينه ذي 💜</p>
+        <p>الدعم يكون عن طريق صفحتها في كريترز — منصة سعودية تقدر تدعم فيها بطرق الدفع المحلية بكل سهولة.</p>
+        <a class="btn p" href="https://creators.sa/rawanrr" target="_blank" rel="noopener">ادعم روان على كريترز</a>
+      </div>
+      <div class="ways">
+        <a class="way" href="https://creators.sa/rawanrr" target="_blank" rel="noopener"><span class="ic">💸</span><div><b>دعم مباشر</b><span>creators.sa/rawanrr</span></div></a>
+        <a class="way" href="https://kick.com/rrawan" target="_blank" rel="noopener"><span class="ic">⭐</span><div><b>اشتراك في كيك</b><span>اشترك بالقناة وخذ مميزات الشات</span></div></a>
+        <a class="way" href="https://kick.com/rrawan" target="_blank" rel="noopener"><span class="ic">💚</span><div><b>تابع وشارك</b><span>المتابعة والمشاركة دعم مجاني</span></div></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.soc{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+.s{display:flex;align-items:center;gap:14px;padding:16px;border-radius:var(--r);background:var(--card);border:1px solid var(--line);transition:transform .15s,border-color .15s}
+.s:hover{transform:translateY(-3px);border-color:var(--c)}
+.s .ic{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:var(--c);flex:none}
+.s .ic svg{width:24px;height:24px;fill:var(--f,#fff)}
+.s b{display:block;font-size:17px}.s span{color:var(--mute);font-size:14px;direction:ltr;display:block;text-align:right}
+</style>
+<section id="socials">
+  <div class="wrap">
+    <h2>الحسابات</h2>
+    <p class="sub">تابع روان في كل مكان.</p>
+    <div class="soc" id="soc"></div>
+  </div>
+</section>
+
+<style>
+.dc{display:flex;align-items:center;gap:24px;flex-wrap:wrap;padding:clamp(24px,4vw,44px);border-radius:28px;background:linear-gradient(120deg,#5865f2,#3b44c4);color:#fff}
+.dc svg{width:72px;height:72px;fill:#fff;flex:none}
+.dc h2{margin:0}.dc p{margin:6px 0 0;opacity:.85}
+.dc .btn{margin-inline-start:auto;background:#fff;color:#2b31a0;border-color:#fff}
+</style>
+<section id="discord">
+  <div class="wrap">
+    <div class="dc">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.4 18.4 0 0 0-5.6 0L8.6 3a19.7 19.7 0 0 0-4.9 1.5C.6 9.1-.3 13.6.1 18.1a19.9 19.9 0 0 0 6 3l1.3-2.1a12.9 12.9 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4a12.8 12.8 0 0 1-2 1l1.3 2.1a19.8 19.8 0 0 0 6-3c.5-5.2-.9-9.7-3.6-13.7zM8 15.3c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4zm8 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4z"/></svg>
+      <div><h2>سيرفر الديسكورد</h2><p>انضم لمجتمع روان — سوالف، إعلانات البث، وفعاليات.</p></div>
+      <a class="btn" href="https://discord.gg/WXUcSybeq" target="_blank" rel="noopener">ادخل السيرفر</a>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between}
+</style>
+<footer>
+  <div class="wrap"><span>© 2026 rRawan — كل الحقوق محفوظة</span><a href="#top">↑ فوق</a></div>
+</footer>
+
+<script>
+{
+const clips=[
+ ["clip_01M1Q9GN6J72V237DA4TMWTEX7","ذبحت متابعيني",336,30,"Just Chatting","2026-09-04"],
+ ["clip_01M4FHSZPB2NPG509T4W033KSM","النقده",238,63,"GTA V","2026-10-09"],
+ ["clip_01M32BTKAVFB4K6XG3WFS7APFW","زط",110,30,"Just Chatting","2026-09-21"],
+ ["clip_01M3XNQAXC6K2R43TCMNFE46SF","1V2",75,180,"GTA V","2026-10-02"],
+ ["clip_01M3XKXY0WHX6MYFKY7WCAT9S5","ههههههههههههههههه",61,180,"GTA V","2026-10-02"],
+ ["clip_01M522EHTJXPS9T4RV9FFZJZS8","صدمه",50,25,"GTA V","2026-10-16"],
+ ["clip_01M7QG3NKZ2X64R6J9S3AEDC94","فضيحة",47,24,"Jawlah","2026-11-18"],
+ ["clip_01M4GZSBZQS4J2YNTHT1XECG8Y","مضاربة عمال",46,37,"GTA V","2026-10-09"],
+ ["clip_01M4F8FF88RGJX85GDSS23WTMB","يسش",45,30,"GTA V","2026-10-09"],
+ ["clip_01M4H0CFFG7572D0Q3K0NSY8QC","كتاب لا تقلق",38,42,"GTA V","2026-10-09"],
+ ["clip_01M5SWJDVB9W7PQ41P512FMWV0","طيحه من البراشوت مع تاف و المسعف",24,180,"GTA V","2026-10-25"],
+ ["clip_01M8TK2BGFDK94TH15XHS81DR7","لقطة جديدة",8,27,"GTA V","2026-12-02"]
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const dur=s=>Math.floor(s/60)+":"+String(s%60).padStart(2,"0");
+const thumbs={
+ "clip_01M1Q9GN6J72V237DA4TMWTEX7":"99","clip_01M4FHSZPB2NPG509T4W033KSM":"9f","clip_01M32BTKAVFB4K6XG3WFS7APFW":"20",
+ "clip_01M3XNQAXC6K2R43TCMNFE46SF":"e2","clip_01M3XKXY0WHX6MYFKY7WCAT9S5":"49","clip_01M522EHTJXPS9T4RV9FFZJZS8":"46",
+ "clip_01M7QG3NKZ2X64R6J9S3AEDC94":"6a","clip_01M4GZSBZQS4J2YNTHT1XECG8Y":"8f","clip_01M4F8FF88RGJX85GDSS23WTMB":"46",
+ "clip_01M4H0CFFG7572D0Q3K0NSY8QC":"21","clip_01M5SWJDVB9W7PQ41P512FMWV0":"e6","clip_01M8TK2BGFDK94TH15XHS81DR7":"39"};
+const grid=document.getElementById("grid");
+function render(by){
+  const list=[...clips].sort((a,b)=>by==="views"?b[2]-a[2]:b[5].localeCompare(a[5]));
+  grid.innerHTML=list.map(([id,t,v,d,cat,date])=>`
+   <a class="clip" href="https://kick.com/rrawan/clips/${esc(id)}" target="_blank" rel="noopener">
+    <div class="th"><img loading="lazy" src="https://clips.kick.com/clips/${thumbs[id]}/${esc(id)}/thumbnail.webp" alt="">
+     <span class="v">👁 ${v}</span><span class="d">${dur(d)}</span>
+     <span class="play"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span></div>
+    <div class="info"><h3>${esc(t)}</h3><p>${esc(cat)} · ${esc(date)}</p></div>
+   </a>`).join("");
+}
+render("views");
+document.querySelectorAll(".sort button").forEach(b=>b.addEventListener("click",()=>{
+  document.querySelectorAll(".sort button").forEach(x=>x.setAttribute("aria-pressed",x===b));
+  render(b.dataset.s);
+}));
+
+const I={
+ kick:'<path d="M2 2h6v4h2V4h2V2h10v6h-2v2h-2v4h2v2h2v6H12v-2h-2v-2H8v4H2z"/>',
+ tiktok:'<path d="M16.6 2h-3.4v13.4a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .8.1V9.1a6.4 6.4 0 1 0 5.5 6.3V8.6a8 8 0 0 0 4.7 1.5V6.7a4.7 4.7 0 0 1-4.7-4.7z"/>',
+ x:'<path d="M17.8 2h3.4l-7.4 8.5L22.5 22h-6.8l-5.3-7-6.1 7H.9l7.9-9.1L.5 2h7l4.8 6.4zm-1.2 18h1.9L6.5 3.9H4.5z"/>',
+ ig:'<path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM12 2c-2.7 0-3.1 0-4.1.1C3.6 2.3 2.3 4.4 2.1 7.9 2 9 2 9.3 2 12s0 3.1.1 4.1c.2 3.5 1.5 5.6 5.8 5.8 1 .1 1.4.1 4.1.1s3.1 0 4.1-.1c3.5-.2 5.6-1.5 5.8-5.8.1-1 .1-1.4.1-4.1s0-3.1-.1-4.1c-.2-3.5-1.5-5.6-5.8-5.8C15.1 2 14.7 2 12 2zm0 1.8c2.7 0 3 0 4 .1 2.6.1 3.9 1.3 4 4 .1 1 .1 1.3.1 4s0 3-.1 4c-.1 2.7-1.4 3.9-4 4-1 .1-1.3.1-4 .1s-3 0-4-.1c-2.7-.1-3.9-1.4-4-4-.1-1-.1-1.3-.1-4s0-3 .1-4c.1-2.7 1.4-3.9 4-4 1-.1 1.3-.1 4-.1z"/>',
+ dc:'<path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.4 18.4 0 0 0-5.6 0L8.6 3a19.7 19.7 0 0 0-4.9 1.5C.6 9.1-.3 13.6.1 18.1a19.9 19.9 0 0 0 6 3l1.3-2.1a12.9 12.9 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4a12.8 12.8 0 0 1-2 1l1.3 2.1a19.8 19.8 0 0 0 6-3c.5-5.2-.9-9.7-3.6-13.7zM8 15.3c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4zm8 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4z"/>',
+ heart:'<path d="M12 21s-7.5-4.6-9.6-9.2C.8 8.2 3 4.5 6.6 4.5c2 0 3.3 1 4.1 2.2h2.6c.8-1.2 2.1-2.2 4.1-2.2 3.6 0 5.8 3.7 4.2 7.3C19.5 16.4 12 21 12 21z"/>'
+};
+const socials=[
+ ["Kick","rrawan","https://kick.com/rrawan","kick","#53fc18","#061200"],
+ ["TikTok","@._rx","https://tiktok.com/@._rx","tiktok","#111","#fff"],
+ ["X","@nfvvr","https://x.com/nfvvr","x","#000","#fff"],
+ ["Instagram","@rvnmaybe","https://instagram.com/rvnmaybe","ig","linear-gradient(45deg,#f9a825,#e1306c,#833ab4)","#fff"],
+ ["Discord","سيرفر روان","https://discord.gg/WXUcSybeq","dc","#5865f2","#fff"],
+ ["الدعم","creators.sa/rawanrr","https://creators.sa/rawanrr","heart","#ff5fa2","#1a0010"]
+];
+document.getElementById("soc").innerHTML=socials.map(([n,h,u,i,c,f])=>
+ `<a class="s" style="--c:${c};--f:${f}" href="${u}" target="_blank" rel="noopener">
+   <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true">${I[i]}</svg></span>
+   <div><b>${n}</b><span>${esc(h)}</span></div></a>`).join("");
+}
+</script>
+</body>
+</html>
