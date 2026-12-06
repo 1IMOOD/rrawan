@@ -305,7 +305,7 @@ function goal(n){
 }
 function since(start){
   const s=Math.max(0,(Date.now()-new Date(start.replace(" ","T")+"Z"))/1000|0);
-  return Math.floor(s/3600)+":"+String(Math.floor(s%3600/60)).padStart(2,"0");
+  return String(Math.floor(s/3600)).padStart(2,"0")+":"+String(Math.floor(s%3600/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0");
 }
 let liveStart=null;
 async function tick(){
@@ -337,7 +337,7 @@ async function tick(){
   }
 }
 tick();setInterval(tick,20000);
-setInterval(()=>{if(liveStart)$("mU").textContent=since(liveStart)},30000);
+setInterval(()=>{if(liveStart)$("mU").textContent=since(liveStart)},1000);
 
 /* ---- الكليبات ---- */
 let clips=[
